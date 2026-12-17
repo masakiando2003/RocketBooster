@@ -24,11 +24,11 @@ public partial class Option : MonoBehaviour
             case "Easy":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         confirmResetDataLabelText.text = option_EN.GetLabelContent("ConfirmResetDataText") + "\"" + option_EN.GetLabelContent("EasyButtonText") + "\"?";
                         confirmResetDataLabelText.font = optionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         confirmResetDataLabelText.text = "\"" + option_JP.GetLabelContent("EasyButtonText") + "\"" + option_JP.GetLabelContent("ConfirmResetDataText") +  "?";
                         confirmResetDataLabelText.font = optionJPFont;
                         break;
@@ -37,11 +37,11 @@ public partial class Option : MonoBehaviour
             case "Normal":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         confirmResetDataLabelText.text = option_EN.GetLabelContent("ConfirmResetDataText") + "\"" + option_EN.GetLabelContent("NormalButtonText") + "\"?";
                         confirmResetDataLabelText.font = optionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         confirmResetDataLabelText.text = "\"" + option_JP.GetLabelContent("NormalButtonText") + "\"" + option_JP.GetLabelContent("ConfirmResetDataText") + "?";
                         confirmResetDataLabelText.font = optionJPFont;
                         break;
@@ -50,11 +50,11 @@ public partial class Option : MonoBehaviour
             case "Hard":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         confirmResetDataLabelText.text = option_EN.GetLabelContent("ConfirmResetDataText") + "\"" + option_EN.GetLabelContent("HardButtonText") + "\"?";
                         confirmResetDataLabelText.font = optionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         confirmResetDataLabelText.text = "\"" + option_JP.GetLabelContent("HardButtonText") + "\"" + option_JP.GetLabelContent("ConfirmResetDataText") + "?";
                         confirmResetDataLabelText.font = optionJPFont;
                         break;

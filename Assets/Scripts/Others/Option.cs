@@ -61,13 +61,13 @@ public partial class Option : MonoBehaviour
     private void Initialization()
     {
         numPlayers = 5;
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 optionTitleText.text = option_EN.GetLabelContent("OptionTitleText");
                 optionTitleText.font = optionENFont;
                 titleButtonText.text = option_EN.GetLabelContent("TitleButtonText");
@@ -148,7 +148,7 @@ public partial class Option : MonoBehaviour
                 bgmVolumeValueText.font = optionENFont;
                 seVolumeValueText.font = optionENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 optionTitleText.text = option_JP.GetLabelContent("OptionTitleText");
                 optionTitleText.font = optionJPFont;
                 optionTitleText.fontStyle = FontStyle.Bold;

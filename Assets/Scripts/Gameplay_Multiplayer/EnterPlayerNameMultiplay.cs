@@ -37,13 +37,13 @@ public class EnterPlayerNameMultiplay : MonoBehaviour
         enterPlayerNameCanvas.SetActive(true);
         pleaseWaitCanvas.SetActive(false);
 
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 enterPlayerNameTitleText.text = multiplay_enter_name_EN.GetLabelContent("EnterPlayerNameTitleText");
                 enterPlayerNameTitleText.font = multiplayEnterNameENFont;
                 proceedButtonText.text = multiplay_enter_name_EN.GetLabelContent("ProceedButtonText");
@@ -66,7 +66,7 @@ public class EnterPlayerNameMultiplay : MonoBehaviour
                     playerNameInput[i].textComponent.font = multiplayEnterNameENFont;
                 }
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 errorText.fontStyle = FontStyle.Bold;
                 enterPlayerNameTitleText.text = multiplay_enter_name_JP.GetLabelContent("EnterPlayerNameTitleText");
                 enterPlayerNameTitleText.font = multiplayEnterNameJPFont;
@@ -105,10 +105,10 @@ public class EnterPlayerNameMultiplay : MonoBehaviour
         {
             switch (Language.gameDisplayLanguage)
             {
-                case Language.DisplayLanauge.English:
+                case Language.DisplayLanguage.English:
                     playerNamePlaceHolderText[i].text = multiplay_enter_name_EN.GetLabelContent("PlayerNamePlaceholderText");
                     break;
-                case Language.DisplayLanauge.Japanese:
+                case Language.DisplayLanguage.Japanese:
                     playerNamePlaceHolderText[i].text = multiplay_enter_name_JP.GetLabelContent("PlayerNamePlaceholderText");
                     break;
             }
@@ -127,10 +127,10 @@ public class EnterPlayerNameMultiplay : MonoBehaviour
                 errorText.enabled = true;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         errorText.text = "Player " + (playerIndex + 1) + multiplay_enter_name_EN.GetLabelContent("ErrorText");
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         errorText.text = "ÉvÉåÉCÉÑÅ[ " + (playerIndex + 1) + multiplay_enter_name_JP.GetLabelContent("ErrorText");
                         break;
                 }

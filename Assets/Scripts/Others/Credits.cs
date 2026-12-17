@@ -25,13 +25,13 @@ public class Credits : MonoBehaviour
         developersSection.SetActive(true);
         unityAssetsSection.SetActive(false);
         othersSection.SetActive(false);
-        if(Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if(Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 creditsTitleText.text = creditEN.GetLabelContent("CreditsTitleText");
                 creditsTitleText.font = creditENFont;
                 developersButtonText.text = creditEN.GetLabelContent("DevelopersButtonText");
@@ -49,7 +49,7 @@ public class Credits : MonoBehaviour
                 unityAssetsDetailTextJP.SetActive(false);
                 othersDetailTextJP.SetActive(false);
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 creditsTitleText.text = creditJP.GetLabelContent("CreditsTitleText");
                 creditsTitleText.font = creditJPFont;
                 developersButtonText.text = creditJP.GetLabelContent("DevelopersButtonText");

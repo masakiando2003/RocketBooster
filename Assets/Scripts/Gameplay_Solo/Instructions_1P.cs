@@ -54,9 +54,9 @@ public partial class Instructions_1P : MonoBehaviour
 
     private void Initialization()
     {
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.Japanese;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.Japanese;
         }
         view1Flag = true;
         instructionCanvas.SetActive(true);
@@ -87,11 +87,11 @@ public partial class Instructions_1P : MonoBehaviour
             case "Easy":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         stageEasyImageEN.SetActive(true);
                         stageEasyImageJP.SetActive(false);
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         stageEasyImageJP.SetActive(true);
                         stageEasyImageEN.SetActive(false);
                         break;
@@ -105,11 +105,11 @@ public partial class Instructions_1P : MonoBehaviour
             case "Normal":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         stageNormalImageEN.SetActive(true);
                         stageNormalImageJP.SetActive(false);
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         stageNormalImageJP.SetActive(true);
                         stageNormalImageEN.SetActive(false);
                         break;
@@ -123,11 +123,11 @@ public partial class Instructions_1P : MonoBehaviour
             case "Hard":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         stageHardImageEN.SetActive(true);
                         stageHardImageJP.SetActive(false);
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         stageHardImageJP.SetActive(true);
                         stageHardImageEN.SetActive(false);
                         break;
@@ -142,7 +142,7 @@ public partial class Instructions_1P : MonoBehaviour
         ReadRankingData(rankingDataFile);
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 instructionTitleText.text = instruction1P_EN.GetLabelContent("InstructionTitleText");
                 instructionTitleText.font = instructionENFont;
                 missionButtonText.text = instruction1P_EN.GetLabelContent("MissionButtonText");
@@ -233,7 +233,7 @@ public partial class Instructions_1P : MonoBehaviour
                     rankingPlayerPositionLabelTexts[i].font = instructionENFont;
                 }
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 instructionTitleText.text = instruction1P_JP.GetLabelContent("InstructionTitleText");
                 instructionTitleText.font = instructionJPFont;
                 instructionTitleText.fontStyle = FontStyle.Bold;

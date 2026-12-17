@@ -33,11 +33,11 @@ public partial class GameManagerSolo : MonoBehaviour
         string startGameLabelText;
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 startGameLabelText = gameplaySolo_EN.GetLabelContent("StartGameLabelText");
                 countDownTimeText.text = (remainingSeconds > 0) ? remainingSeconds.ToString() : startGameLabelText;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 startGameLabelText = gameplaySolo_JP.GetLabelContent("StartGameLabelText");
                 countDownTimeText.text = (remainingSeconds > 0) ? remainingSeconds.ToString() : startGameLabelText;
                 break;

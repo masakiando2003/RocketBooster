@@ -246,16 +246,16 @@ public class PlayerItem : MonoBehaviour
                 {
                     teamBelongsTo = "Team B";
                 }
-                targetPlayer = GameManagerMultiplay.Instance.GetClosetPlayerRocketTeamPlay(playerID, teamBelongsTo);
-                targetPlayerName = GameManagerMultiplay.Instance.GetClosetPlayerNameTeamPlay(playerID, teamBelongsTo);
-                targetPlayerID = GameManagerMultiplay.Instance.GetClosetPlayerIDTeamPlay(playerID, teamBelongsTo);
+                targetPlayer = GameManagerMultiplay.Instance.GetClosestPlayerRocketTeamPlay(playerID, teamBelongsTo);
+                targetPlayerName = GameManagerMultiplay.Instance.GetClosestPlayerNameTeamPlay(playerID, teamBelongsTo);
+                targetPlayerID = GameManagerMultiplay.Instance.GetClosestPlayerIDTeamPlay(playerID, teamBelongsTo);
             }
             else
             {
                 //Debug.Log("Battle Royale CASE");
-                targetPlayer = GameManagerMultiplay.Instance.GetClosetPlayerRocketBattleRoyale(playerID);
-                targetPlayerName = GameManagerMultiplay.Instance.GetClosetPlayerNameBattleRoyale(playerID);
-                targetPlayerID = GameManagerMultiplay.Instance.GetClosetPlayerIDBattleRoyale(playerID);
+                targetPlayer = GameManagerMultiplay.Instance.GetClosestPlayerRocketBattleRoyale(playerID);
+                targetPlayerName = GameManagerMultiplay.Instance.GetClosestPlayerNameBattleRoyale(playerID);
+                targetPlayerID = GameManagerMultiplay.Instance.GetClosestPlayerIDBattleRoyale(playerID);
             }
             if (targetPlayer != null && targetPlayerName != "")
             {

@@ -4,12 +4,12 @@ using UnityEngine;
 
 public class Language : MonoBehaviour
 {
-    public enum DisplayLanauge
+    public enum DisplayLanguage
     {
         None = 0,
         English,
         Japanese
     }
 
-    public static DisplayLanauge gameDisplayLanguage = DisplayLanauge.None;
+    public static DisplayLanguage gameDisplayLanguage = DisplayLanguage.None;
 }

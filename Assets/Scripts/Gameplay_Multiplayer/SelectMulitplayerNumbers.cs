@@ -42,13 +42,13 @@ public class SelectMulitplayerNumbers : MonoBehaviour
         battleModeCanvas.SetActive(false);
         pleaseWaitCanvas.SetActive(false);
 
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 players_2_Button_Text.text = multiplaySelectNumPlayers_EN.GetLabelContent("2PlayersText");
                 players_2_Button_Text.font = multiplaySelectNumPlayersENFont;
                 players_3_Button_Text.text = multiplaySelectNumPlayers_EN.GetLabelContent("3PlayersText");
@@ -76,7 +76,7 @@ public class SelectMulitplayerNumbers : MonoBehaviour
                 pleaseWaitLabelText.text = multiplaySelectNumPlayers_EN.GetLabelContent("PleaseWaitLabelText");
                 pleaseWaitLabelText.font = multiplaySelectNumPlayersENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 players_2_Button_Text.text = multiplaySelectNumPlayers_JP.GetLabelContent("2PlayersText");
                 players_2_Button_Text.font = multiplaySelectNumPlayersJPFont;
                 players_2_Button_Text.fontStyle = FontStyle.Bold;
@@ -170,10 +170,10 @@ public class SelectMulitplayerNumbers : MonoBehaviour
         joysticksConnectedText.text = numJoysticksConnected.ToString();
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 joysticksConnectedText.font = multiplaySelectNumPlayersENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 joysticksConnectedText.font = multiplaySelectNumPlayersJPFont;
                 joysticksConnectedText.fontStyle = FontStyle.Bold;
                 break;
@@ -185,10 +185,10 @@ public class SelectMulitplayerNumbers : MonoBehaviour
         numOfPlayersText.text = numOfPlayers.ToString();
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 numOfPlayersText.font = multiplaySelectNumPlayersENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 numOfPlayersText.font = multiplaySelectNumPlayersJPFont;
                 numOfPlayersText.fontStyle = FontStyle.Bold;
                 break;
@@ -204,11 +204,11 @@ public class SelectMulitplayerNumbers : MonoBehaviour
             case "BattleRoyale":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         gameModeText.text = multiplaySelectNumPlayers_EN.GetLabelContent("BattleRoyale");
                         gameModeText.font = multiplaySelectNumPlayersENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         gameModeText.text = multiplaySelectNumPlayers_JP.GetLabelContent("BattleRoyale");
                         gameModeText.font = multiplaySelectNumPlayersJPFont;
                         gameModeText.fontStyle = FontStyle.Bold;
@@ -218,11 +218,11 @@ public class SelectMulitplayerNumbers : MonoBehaviour
             case "TeamPlay":
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         gameModeText.text = multiplaySelectNumPlayers_EN.GetLabelContent("TeamPlay");
                         gameModeText.font = multiplaySelectNumPlayersENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         gameModeText.text = multiplaySelectNumPlayers_JP.GetLabelContent("TeamPlay");
                         gameModeText.font = multiplaySelectNumPlayersJPFont;
                         gameModeText.fontStyle = FontStyle.Bold;

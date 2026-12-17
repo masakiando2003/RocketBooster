@@ -271,7 +271,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
         }
     }
 
-    public GameObject GetClosetPlayerRocketBattleRoyale(int playerID)
+    public GameObject GetClosestPlayerRocketBattleRoyale(int playerID)
     {
         GameObject closetPlayerRocket = null;
         int playerIndex = playerID - 1;
@@ -293,7 +293,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
         return closetPlayerRocket;
     }
 
-    public string GetClosetPlayerNameBattleRoyale(int playerID)
+    public string GetClosestPlayerNameBattleRoyale(int playerID)
     {
         string closePlayerName = "";
         int playerIndex = playerID - 1;
@@ -315,7 +315,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
         return closePlayerName;
     }
 
-    public int GetClosetPlayerIDBattleRoyale(int playerID)
+    public int GetClosestPlayerIDBattleRoyale(int playerID)
     {
         int closetPlayerID = 0;
         int playerIndex = playerID - 1;
@@ -337,7 +337,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
         return closetPlayerID;
     }
 
-    public GameObject GetClosetPlayerRocketTeamPlay(int playerID, string teamBelongsTo)
+    public GameObject GetClosestPlayerRocketTeamPlay(int playerID, string teamBelongsTo)
     {
         GameObject closetPlayerRocket = null;
         int playerIndex = playerID - 1;
@@ -370,7 +370,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
         return closetPlayerRocket;
     }
 
-    public string GetClosetPlayerNameTeamPlay(int playerID, string teamBelongsTo)
+    public string GetClosestPlayerNameTeamPlay(int playerID, string teamBelongsTo)
     {
         string closePlayerName = "";
         int playerIndex = playerID - 1;
@@ -403,7 +403,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
         return closePlayerName;
     }
 
-    public int GetClosetPlayerIDTeamPlay(int playerID, string teamBelongsTo)
+    public int GetClosestPlayerIDTeamPlay(int playerID, string teamBelongsTo)
     {
         int closetPlayerID = 0;
         int playerIndex = playerID - 1;

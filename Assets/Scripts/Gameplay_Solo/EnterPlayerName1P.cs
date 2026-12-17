@@ -27,9 +27,9 @@ public class EnterPlayerName1P : MonoBehaviour
         playerNameCanvas.SetActive(true);
         pleaseWaitCanvas.SetActive(false);
         errorText.enabled = false;
-        if(Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if(Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         playerNameInput.ActivateInputField();
     }
@@ -38,7 +38,7 @@ public class EnterPlayerName1P : MonoBehaviour
     {
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 errorText.text = enterPlayerName1P_EN.GetLabelContent("ErrorText");
                 errorText.font = enterPlayerName1PENFont;
                 playerNameTitleText.text = enterPlayerName1P_EN.GetLabelContent("PlayerNameTitleText");
@@ -53,7 +53,7 @@ public class EnterPlayerName1P : MonoBehaviour
                 titleText.font = enterPlayerName1PENFont;
                 playerNameInput.textComponent.font = enterPlayerName1PENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 errorText.text = enterPlayerName1P_JP.GetLabelContent("ErrorText");
                 errorText.font = enterPlayerName1PJPFont;
                 playerNameTitleText.text = enterPlayerName1P_JP.GetLabelContent("PlayerNameTitleText");

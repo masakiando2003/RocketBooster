@@ -123,7 +123,7 @@ Title                         タイトル
 
 9. 難易度 × 言語の switch/case 重複(`Option.cs`)をデータ駆動化。
 10. グローバルな `static` 可変状態(TempSave 群)の初期化・`ScriptableObject` 化。
-11. 命名タイプミス(`DisplayLanauge` / `Closet` / `Elasped` 等)の修正。
+11. 命名タイプミスの修正(🔶 一部対応。enum `DisplayLanauge`→`DisplayLanguage`、メソッド `GetCloset…`→`GetClosest…` を修正。`…TimeElaspedText` は `[SerializeField]` でシーン/プレハブに配線されており、改名すると Inspector 参照が切れるため意図的に保留)。
 12. 残存 `Debug.Log` の除去(✅ 対応済み)。
 13. コメントアウトされた死コードの削除(🔶 一部対応。`currentBoostFillArea`/旧 `boostSlider`/`Rotate360` の未使用実装を削除。意図的な機能トグル・デバッグフックは保持)。
 14. 自動テストの導入(Unity Test Framework)。

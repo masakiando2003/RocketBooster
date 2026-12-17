@@ -25,9 +25,9 @@ public class ControlTypeManager : MonoBehaviour
 
     private void Initialization()
     {
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         controlTypeCanvas.SetActive(true);
         pleaseWaitCanvas.SetActive(false);
@@ -53,7 +53,7 @@ public class ControlTypeManager : MonoBehaviour
 
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 controlTypeTitleText.text = controlTypeEN.GetLabelContent("ControlTypeTitleText");
                 controlTypeTitleText.font = controlTypeENFont;
                 joystickHintText.text = "("+controlTypeEN.GetLabelContent("JoystickHintText")+")";
@@ -71,7 +71,7 @@ public class ControlTypeManager : MonoBehaviour
                 chosenControlTypeText.text = controlTypeEN.GetLabelContent("Type1Text");
                 chosenControlTypeText.font = controlTypeENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 controlTypeTitleText.text = controlTypeJP.GetLabelContent("ControlTypeTitleText");
                 controlTypeTitleText.font = controlTypeJPFont;
                 controlTypeTitleText.fontStyle = FontStyle.Bold;
@@ -113,11 +113,11 @@ public class ControlTypeManager : MonoBehaviour
                 controlType2Keyboard.SetActive(false);
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         chosenControlTypeText.text = controlTypeEN.GetLabelContent("Type1Text");
                         chosenControlTypeText.font = controlTypeENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         chosenControlTypeText.text = controlTypeJP.GetLabelContent("Type1Text");
                         chosenControlTypeText.font = controlTypeJPFont;
                         chosenControlTypeText.fontStyle = FontStyle.Bold;
@@ -133,11 +133,11 @@ public class ControlTypeManager : MonoBehaviour
                 controlType2Keyboard.SetActive(true);
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         chosenControlTypeText.text = controlTypeEN.GetLabelContent("Type2Text");
                         chosenControlTypeText.font = controlTypeENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         chosenControlTypeText.text = controlTypeJP.GetLabelContent("Type2Text");
                         chosenControlTypeText.font = controlTypeJPFont;
                         chosenControlTypeText.fontStyle = FontStyle.Bold;

@@ -78,7 +78,7 @@ public partial class Option : MonoBehaviour
                     }
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             rankingEasyFinalPositionText[index].text = data.finalPosition.Replace("Goal", option_EN.GetLabelContent("GoalText"))
                                                                                          .Replace("Check Point", option_EN.GetLabelContent("CheckPointText"))
                                                                                          .Replace("Start", option_EN.GetLabelContent("StartText"));
@@ -86,7 +86,7 @@ public partial class Option : MonoBehaviour
                             rankingEasyRemainingTimeText[index].font = optionENFont;
                             rankingEasyTimeElaspedText[index].font = optionENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             rankingEasyFinalPositionText[index].text = data.finalPosition.Replace("Goal", option_JP.GetLabelContent("GoalText"))
                                                                                          .Replace("Check Point", option_JP.GetLabelContent("CheckPointText"))
                                                                                          .Replace("Start", option_JP.GetLabelContent("StartText"));
@@ -116,7 +116,7 @@ public partial class Option : MonoBehaviour
                     }
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             rankingNormalFinalPositionText[index].text = data.finalPosition.Replace("Goal", option_EN.GetLabelContent("GoalText"))
                                                                                          .Replace("Check Point", option_EN.GetLabelContent("CheckPointText"))
                                                                                          .Replace("Start", option_EN.GetLabelContent("StartText"));
@@ -124,7 +124,7 @@ public partial class Option : MonoBehaviour
                             rankingNormalRemainingTimeText[index].font = optionENFont;
                             rankingNormalTimeElaspedText[index].font = optionENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             rankingNormalFinalPositionText[index].text = data.finalPosition.Replace("Goal", option_JP.GetLabelContent("GoalText"))
                                                                                          .Replace("Check Point", option_JP.GetLabelContent("CheckPointText"))
                                                                                          .Replace("Start", option_JP.GetLabelContent("StartText"));
@@ -155,7 +155,7 @@ public partial class Option : MonoBehaviour
                     }
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             rankingHardFinalPositionText[index].text = data.finalPosition.Replace("Goal", option_EN.GetLabelContent("GoalText"))
                                                                                          .Replace("Check Point", option_EN.GetLabelContent("CheckPointText"))
                                                                                          .Replace("Start", option_EN.GetLabelContent("StartText"));
@@ -163,7 +163,7 @@ public partial class Option : MonoBehaviour
                             rankingHardRemainingTimeText[index].font = optionENFont;
                             rankingHardTimeElaspedText[index].font = optionENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             rankingHardFinalPositionText[index].text = data.finalPosition.Replace("Goal", option_JP.GetLabelContent("GoalText"))
                                                                                          .Replace("Check Point", option_JP.GetLabelContent("CheckPointText"))
                                                                                          .Replace("Start", option_JP.GetLabelContent("StartText"));
