@@ -36,11 +36,11 @@ public partial class GameManagerMultiplay : MonoBehaviour
         int remainingSeconds = Mathf.FloorToInt(countDownTimer);
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 countDownTimeText.text = (remainingSeconds > 0) ? remainingSeconds.ToString() : gameManagerMultiplay_EN.GetLabelContent("GoText");
                 countDownTimeText.font = gameManagerMultiplayENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 countDownTimeText.text = (remainingSeconds > 0) ? remainingSeconds.ToString() : gameManagerMultiplay_JP.GetLabelContent("GoText");
                 countDownTimeText.font = gameManagerMultiplayJPFont;
                 countDownTimeText.fontStyle = FontStyle.Bold;
@@ -77,11 +77,11 @@ public partial class GameManagerMultiplay : MonoBehaviour
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 playerCheckPointTexts[playerIndex].text = currentCheckPoint;
                 playerCheckPointTexts[playerIndex].font = gameManagerMultiplayENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 playerCheckPointTexts[playerIndex].text = currentCheckPoint.Replace("Start", gameManagerMultiplay_JP.GetLabelContent("StartText"))
                                                                            .Replace("CheckPoint", gameManagerMultiplay_JP.GetLabelContent("CheckpointText"))
                                                                            .Replace("Goal", gameManagerMultiplay_JP.GetLabelContent("GoalText"));
@@ -242,11 +242,11 @@ public partial class GameManagerMultiplay : MonoBehaviour
             case 0:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         playerPositionTexts[playerIndex].text = "1st";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         playerPositionTexts[playerIndex].text = "1��";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayJPFont;
                         playerPositionTexts[playerIndex].fontStyle = FontStyle.Bold;
@@ -256,11 +256,11 @@ public partial class GameManagerMultiplay : MonoBehaviour
             case 1:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         playerPositionTexts[playerIndex].text = "2nd";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         playerPositionTexts[playerIndex].text = "2��";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayJPFont;
                         playerPositionTexts[playerIndex].fontStyle = FontStyle.Bold;
@@ -270,11 +270,11 @@ public partial class GameManagerMultiplay : MonoBehaviour
             case 2:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         playerPositionTexts[playerIndex].text = "3rd";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         playerPositionTexts[playerIndex].text = "3��";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayJPFont;
                         playerPositionTexts[playerIndex].fontStyle = FontStyle.Bold;
@@ -284,11 +284,11 @@ public partial class GameManagerMultiplay : MonoBehaviour
             case 3:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         playerPositionTexts[playerIndex].text = "4th";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         playerPositionTexts[playerIndex].text = "4��";
                         playerPositionTexts[playerIndex].font = gameManagerMultiplayJPFont;
                         playerPositionTexts[playerIndex].fontStyle = FontStyle.Bold;

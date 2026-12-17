@@ -48,13 +48,13 @@ public class CameraManagementSolo : MonoBehaviour
         defaultStageViewCameraPosition = defaultStageViewCameraPos;
         defaultStageViewCameraFoV = stageViewCamera.fieldOfView;
         stageCameraMaxFov = stageViewCamera.fieldOfView;
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 playerControlsType1EN.enabled = false;
                 playerControlsType1JP.enabled = false;
                 playerControlsType2EN.enabled = false;
@@ -62,7 +62,7 @@ public class CameraManagementSolo : MonoBehaviour
                 playerControlsHintsEN.enabled = true;
                 playerControlsHintsJP.enabled = false;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 playerControlsType1EN.enabled = false;
                 playerControlsType1JP.enabled = false;
                 playerControlsType2EN.enabled = false;
@@ -92,7 +92,7 @@ public class CameraManagementSolo : MonoBehaviour
                 {
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             switch (ControlType.chosenControlType)
                             {
                                 case "Type1":
@@ -106,7 +106,7 @@ public class CameraManagementSolo : MonoBehaviour
                             }
                             playerControlsHintsEN.enabled = false;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             switch (ControlType.chosenControlType)
                             {
                                 case "Type1":
@@ -127,12 +127,12 @@ public class CameraManagementSolo : MonoBehaviour
                 {
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             playerControlsType1EN.enabled = false;
                             playerControlsType2EN.enabled = false;
                             playerControlsHintsEN.enabled = true;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             playerControlsType1JP.enabled = false;
                             playerControlsType2JP.enabled = false;
                             playerControlsHintsJP.enabled = true;
@@ -244,13 +244,13 @@ public class CameraManagementSolo : MonoBehaviour
         playerRocketCanvas.enabled = true;
         stageViewCanvas.enabled = false;
 
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 playerControlsType1EN.enabled = false;
                 playerControlsType1JP.enabled = false;
                 StageViewCameraControlsEN.enabled = false;
@@ -258,7 +258,7 @@ public class CameraManagementSolo : MonoBehaviour
                 playerControlsHintsEN.enabled = true;
                 playerControlsHintsJP.enabled = false;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 playerControlsType1EN.enabled = false;
                 playerControlsType1JP.enabled = false;
                 StageViewCameraControlsEN.enabled = false;
@@ -279,13 +279,13 @@ public class CameraManagementSolo : MonoBehaviour
         playerRocketCanvas.enabled = false;
         stageViewCanvas.enabled = true;
 
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 StageViewCameraControlsEN.enabled = true;
                 StageViewCameraControlsJP.enabled = false;
                 playerControlsType1EN.enabled = false;
@@ -293,7 +293,7 @@ public class CameraManagementSolo : MonoBehaviour
                 playerControlsHintsEN.enabled = false;
                 playerControlsHintsJP.enabled = false;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 StageViewCameraControlsEN.enabled = false;
                 StageViewCameraControlsJP.enabled = true;
                 playerControlsType1EN.enabled = false;

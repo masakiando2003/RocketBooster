@@ -30,10 +30,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingPlayerNameText[index].text = PlayerPrefs.GetString(Difficulty_1P_TempSave.chosenDifficulty + "_PlayerName_" + (index + 1));
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingPlayerNameText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingPlayerNameText[index].font = instructionJPFont;
                         rankingPlayerNameText[index].fontStyle = FontStyle.Bold;
                         break;
@@ -44,10 +44,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingPlayerNameText[index].text = data.playerName;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingPlayerNameText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingPlayerNameText[index].font = instructionJPFont;
                         rankingPlayerNameText[index].fontStyle = FontStyle.Bold;
                         break;
@@ -58,14 +58,14 @@ public partial class Instructions_1P : MonoBehaviour
             {
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingFinalPositionText[index].text = PlayerPrefs.GetString(Difficulty_1P_TempSave.chosenDifficulty + "_FinalPosition_" + (index + 1))
                                                                                                  .Replace("Goal", instruction1P_EN.GetLabelContent("GoalText"))
                                                                                                  .Replace("Check Point", instruction1P_EN.GetLabelContent("CheckPointText"))
                                                                                                  .Replace("Start", instruction1P_EN.GetLabelContent("StartText"));
                         rankingFinalPositionText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingFinalPositionText[index].text = PlayerPrefs.GetString(Difficulty_1P_TempSave.chosenDifficulty + "_FinalPosition_" + (index + 1))
                                                                                                  .Replace("Goal", instruction1P_JP.GetLabelContent("GoalText"))
                                                                                                  .Replace("Check Point", instruction1P_JP.GetLabelContent("CheckPointText"))
@@ -80,10 +80,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingFinalPositionText[index].text = data.finalPosition;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingFinalPositionText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingFinalPositionText[index].font = instructionJPFont;
                         rankingFinalPositionText[index].fontStyle = FontStyle.Bold;
                         break;
@@ -95,10 +95,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingRemainingTimeText[index].text = PlayerPrefs.GetInt(Difficulty_1P_TempSave.chosenDifficulty + "_RemainingTime_" + (index + 1)).ToString();
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingRemainingTimeText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingRemainingTimeText[index].font = instructionJPFont;
                         rankingRemainingTimeText[index].fontStyle = FontStyle.Bold;
                         break;
@@ -109,10 +109,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingRemainingTimeText[index].text = data.remainingTime.ToString();
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingRemainingTimeText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingRemainingTimeText[index].font = instructionJPFont;
                         rankingRemainingTimeText[index].fontStyle = FontStyle.Bold;
                         break;
@@ -124,10 +124,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingTimeElaspedText[index].text = PlayerPrefs.GetString(Difficulty_1P_TempSave.chosenDifficulty + "_TimeElapsed_" + (index + 1));
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingTimeElaspedText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingTimeElaspedText[index].font = instructionJPFont;
                         rankingTimeElaspedText[index].fontStyle = FontStyle.Bold;
                         break;
@@ -138,10 +138,10 @@ public partial class Instructions_1P : MonoBehaviour
                 rankingTimeElaspedText[index].text = data.timeElapsed;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         rankingTimeElaspedText[index].font = instructionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         rankingTimeElaspedText[index].font = instructionJPFont;
                         rankingTimeElaspedText[index].fontStyle = FontStyle.Bold;
                         break;

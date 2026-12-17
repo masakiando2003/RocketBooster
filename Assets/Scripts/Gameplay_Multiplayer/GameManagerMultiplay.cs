@@ -165,13 +165,13 @@ public partial class GameManagerMultiplay : MonoBehaviour
         countDownTimer = startCountDownTime;
         winnerTeam = "";
         isPaused = false;
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 for(int i = 0; i < playerNameLabelTexts.Length; i++)
                 {
                     playerNameLabelTexts[i].text = gameManagerMultiplay_EN.GetLabelContent("PlayerNameLabelText");
@@ -238,7 +238,7 @@ public partial class GameManagerMultiplay : MonoBehaviour
                 congradulationText.text = gameManagerMultiplay_EN.GetLabelContent("CongradulationText");
                 congradulationText.font = gameManagerMultiplayENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 for (int i = 0; i < playerNameLabelTexts.Length; i++)
                 {
                     playerNameLabelTexts[i].text = gameManagerMultiplay_JP.GetLabelContent("PlayerNameLabelText");

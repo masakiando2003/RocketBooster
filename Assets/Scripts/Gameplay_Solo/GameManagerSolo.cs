@@ -131,17 +131,17 @@ public partial class GameManagerSolo : MonoBehaviour
         playerNameText.text = PlayerNameTempSaveSolo.playerName;
         playerRocket.GetComponent<MovementSolo>().DisablePlayerControl();
         UpdatePlayerBoostText(); // For Debug
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 finalPosition = "Start";
                 finalPositionText.text = finalPosition;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 finalPosition = "�X�^�[�g";
                 finalPositionText.text = finalPosition;
                 finalPositionText.fontStyle = FontStyle.Bold;
@@ -157,7 +157,7 @@ public partial class GameManagerSolo : MonoBehaviour
         ReadRankingData();
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 playerNameLabelText.text = gameplaySolo_EN.GetLabelContent("PlayerNameLabelText");
                 playerNameLabelText.font = gameplaySoloENFont;
                 playerLifeLabelText.text = gameplaySolo_EN.GetLabelContent("PlayerLifeLabelText");
@@ -223,7 +223,7 @@ public partial class GameManagerSolo : MonoBehaviour
                 clearRankingReturnLabelText.text = gameplaySolo_EN.GetLabelContent("ClearRankingReturnLabelText");
                 clearRankingReturnLabelText.font = gameplaySoloENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 playerNameLabelText.text = gameplaySolo_JP.GetLabelContent("PlayerNameLabelText");
                 playerNameLabelText.font = gameplaySoloJPFont;
                 playerNameLabelText.fontStyle = FontStyle.Bold;
@@ -373,11 +373,11 @@ public partial class GameManagerSolo : MonoBehaviour
     {
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 finalPositionText.text = finalPosition;
                 finalPositionText.font = gameplaySoloENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 finalPositionText.text = finalPosition.Replace("Start", gameplaySolo_JP.GetLabelContent("StartPositionText"))
                                                       .Replace("Check Point", gameplaySolo_JP.GetLabelContent("CheckPointPositionText"))
                                                       .Replace("Goal", gameplaySolo_JP.GetLabelContent("GoalPositionText"));

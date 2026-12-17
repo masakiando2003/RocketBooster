@@ -82,16 +82,16 @@ public class MultiplayerInstruction : MonoBehaviour
         btnHints4.GetComponent<Image>().color = buttonNormalColor;
         btnHints5.GetComponent<Image>().color = buttonNormalColor;
         btnHints6.GetComponent<Image>().color = buttonNormalColor;
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (PlayerNameTempSaveMultiplay.numPlayers)
         {
             case 2:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         switch (MultiplayPlayerMode.chosenDifficulty)
                         {
                             case "Easy":
@@ -105,7 +105,7 @@ public class MultiplayerInstruction : MonoBehaviour
                                 break;
                         }
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         switch (MultiplayPlayerMode.chosenDifficulty)
                         {
                             case "Easy":
@@ -124,7 +124,7 @@ public class MultiplayerInstruction : MonoBehaviour
             case 3:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         switch (MultiplayPlayerMode.chosenDifficulty)
                         {
                             case "Easy":
@@ -138,7 +138,7 @@ public class MultiplayerInstruction : MonoBehaviour
                                 break;
                         }
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         switch (MultiplayPlayerMode.chosenDifficulty)
                         {
                             case "Easy":
@@ -157,7 +157,7 @@ public class MultiplayerInstruction : MonoBehaviour
             case 4:
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         switch (MultiplayPlayerMode.chosenDifficulty)
                         {
                             case "Easy":
@@ -171,7 +171,7 @@ public class MultiplayerInstruction : MonoBehaviour
                                 break;
                         }
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         switch (MultiplayPlayerMode.chosenDifficulty)
                         {
                             case "Easy":
@@ -190,7 +190,7 @@ public class MultiplayerInstruction : MonoBehaviour
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 instructionTitleText.text = multiplayerInstruction_EN.GetLabelContent("InstructionTitleText");
                 instructionTitleText.font = multiplayerInstructionENFont;
                 winConditionButtonText.text = multiplayerInstruction_EN.GetLabelContent("WinConditionButtonText");
@@ -264,7 +264,7 @@ public class MultiplayerInstruction : MonoBehaviour
                 joystickControlEN.SetActive(true);
                 joystickControlJP.SetActive(false);
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 instructionTitleText.text = multiplayerInstruction_JP.GetLabelContent("InstructionTitleText");
                 instructionTitleText.font = multiplayerInstructionJPFont;
                 instructionTitleText.fontStyle = FontStyle.Bold;

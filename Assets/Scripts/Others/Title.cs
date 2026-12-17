@@ -24,19 +24,19 @@ public class Title : MonoBehaviour
             switch (getLanguage)
             {
                 case "English":
-                    Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+                    Language.gameDisplayLanguage = Language.DisplayLanguage.English;
                     break;
                 case "Japanese":
-                    Language.gameDisplayLanguage = Language.DisplayLanauge.Japanese;
+                    Language.gameDisplayLanguage = Language.DisplayLanguage.Japanese;
                     break;
             }
         }
         else
         {
             // Default as English
-            if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+            if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
             {
-                Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+                Language.gameDisplayLanguage = Language.DisplayLanguage.English;
                 PlayerPrefs.SetString("currentLanguage", "English");
                 PlayerPrefs.Save();
             }
@@ -73,7 +73,7 @@ public class Title : MonoBehaviour
     {
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 soloPlayerStartText.text = title_EN.GetLabelContent("SoloPlay");
                 soloPlayerStartText.font = titleENFont;
                 soloPlayerStartText.fontStyle = FontStyle.Normal;
@@ -87,7 +87,7 @@ public class Title : MonoBehaviour
                 optionText.font = titleENFont;
                 optionText.fontStyle = FontStyle.Normal;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 soloPlayerStartText.text = title_JP.GetLabelContent("SoloPlay");
                 soloPlayerStartText.font = titleJPFont;
                 soloPlayerStartText.fontStyle = FontStyle.Bold;
@@ -110,18 +110,18 @@ public class Title : MonoBehaviour
         rocketMesh.transform.Rotate(0f, rotationSpeed * Time.deltaTime, 0f);
     }
 
-    public void SetCurrentLanguage(string selectedLanauge)
+    public void SetCurrentLanguage(string selectedLanguage)
     {
-        switch (selectedLanauge)
+        switch (selectedLanguage)
         {
             case "English":
-                Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+                Language.gameDisplayLanguage = Language.DisplayLanguage.English;
                 break;
             case "Japanese":
-                Language.gameDisplayLanguage = Language.DisplayLanauge.Japanese;
+                Language.gameDisplayLanguage = Language.DisplayLanguage.Japanese;
                 break;
         }
-        PlayerPrefs.SetString("currentLanguage", selectedLanauge);
+        PlayerPrefs.SetString("currentLanguage", selectedLanguage);
         PlayerPrefs.Save();
     }
 }

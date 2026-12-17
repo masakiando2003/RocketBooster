@@ -28,9 +28,9 @@ public class MultiplayTeamSelection : MonoBehaviour
 
     private void Initialization()
     {
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         difficultyCanvas.SetActive(true);
         pleaseWaitCanvas.SetActive(false);
@@ -43,10 +43,10 @@ public class MultiplayTeamSelection : MonoBehaviour
             playerNameTexts[i].text = PlayerNameTempSaveMultiplay.playerName[i];
             switch (Language.gameDisplayLanguage)
             {
-                case Language.DisplayLanauge.English:
+                case Language.DisplayLanguage.English:
                     playerNameTexts[i].font = multiplayTeamSelectionENFont;
                     break;
-                case Language.DisplayLanauge.Japanese:
+                case Language.DisplayLanguage.Japanese:
                     playerNameTexts[i].font = multiplayTeamSelectionJPFont;
                     playerNameTexts[i].fontStyle = FontStyle.Bold;
                     break;
@@ -82,7 +82,7 @@ public class MultiplayTeamSelection : MonoBehaviour
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 proceedButtonText.text = multiplayTeamSelection_EN.GetLabelContent("ProceedButtonText");
                 proceedButtonText.font = multiplayTeamSelectionENFont;
                 resetButtonText.text = multiplayTeamSelection_EN.GetLabelContent("ResetButtonText");
@@ -106,7 +106,7 @@ public class MultiplayTeamSelection : MonoBehaviour
                     teamBButtonText[i].font = multiplayTeamSelectionENFont;
                 }
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 proceedButtonText.text = multiplayTeamSelection_JP.GetLabelContent("ProceedButtonText");
                 proceedButtonText.font = multiplayTeamSelectionJPFont;
                 proceedButtonText.fontStyle = FontStyle.Bold;
@@ -154,11 +154,11 @@ public class MultiplayTeamSelection : MonoBehaviour
             {
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         teamNotSelectedFinishedYetText.text = "Team A " + multiplayTeamSelection_EN.GetLabelContent("FullMembersText");
                         teamNotSelectedFinishedYetText.font = multiplayTeamSelectionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         teamNotSelectedFinishedYetText.text = "チームA " + multiplayTeamSelection_JP.GetLabelContent("FullMembersText");
                         teamNotSelectedFinishedYetText.font = multiplayTeamSelectionJPFont;
                         teamNotSelectedFinishedYetText.fontStyle = FontStyle.Bold;
@@ -181,11 +181,11 @@ public class MultiplayTeamSelection : MonoBehaviour
             {
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         teamNotSelectedFinishedYetText.text = "Team B " + multiplayTeamSelection_EN.GetLabelContent("FullMembersText");
                         teamNotSelectedFinishedYetText.font = multiplayTeamSelectionENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         teamNotSelectedFinishedYetText.text = "チームB " + multiplayTeamSelection_JP.GetLabelContent("FullMembersText");
                         teamNotSelectedFinishedYetText.font = multiplayTeamSelectionJPFont;
                         teamNotSelectedFinishedYetText.fontStyle = FontStyle.Bold;

@@ -27,11 +27,11 @@ public partial class GameManagerSolo : MonoBehaviour
             rankingPlayerNameText[index].text = data.playerName;
             switch (Language.gameDisplayLanguage)
             {
-                case Language.DisplayLanauge.English:
+                case Language.DisplayLanguage.English:
                     rankingFinalPositionText[index].text = data.finalPosition.ToString();
                     rankingFinalPositionText[index].font = gameplaySoloENFont;
                     break;
-                case Language.DisplayLanauge.Japanese:
+                case Language.DisplayLanguage.Japanese:
                     rankingFinalPositionText[index].text = data.finalPosition.ToString()
                                                                 .Replace("Start", gameplaySolo_JP.GetLabelContent("StartPositionText"))
                                                                 .Replace("Check Point", gameplaySolo_JP.GetLabelContent("CheckPointPositionText"))
@@ -115,11 +115,11 @@ public partial class GameManagerSolo : MonoBehaviour
                         rankingPlayerNameText[index].text = rankingData.playerName;
                         switch (Language.gameDisplayLanguage)
                         {
-                            case Language.DisplayLanauge.English:
+                            case Language.DisplayLanguage.English:
                                 rankingFinalPositionText[index].text = rankingData.finalPosition.ToString();
                                 rankingFinalPositionText[index].font = gameplaySoloENFont;
                                 break;
-                            case Language.DisplayLanauge.Japanese:
+                            case Language.DisplayLanguage.Japanese:
                                 rankingFinalPositionText[index].text = rankingData.finalPosition.ToString()
                                                                         .Replace("Start", gameplaySolo_JP.GetLabelContent("StartPositionText"))
                                                                         .Replace("Check Point", gameplaySolo_JP.GetLabelContent("CheckPointPositionText"))
@@ -150,11 +150,11 @@ public partial class GameManagerSolo : MonoBehaviour
                     rankingPlayerNameText[index].text = rankingData.playerName;
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             rankingFinalPositionText[index].text = rankingData.finalPosition.ToString();
                             rankingFinalPositionText[index].font = gameplaySoloENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             rankingFinalPositionText[index].text = rankingData.finalPosition.ToString()
                                                                         .Replace("Start", gameplaySolo_JP.GetLabelContent("StartPositionText"))
                                                                         .Replace("Check Point", gameplaySolo_JP.GetLabelContent("CheckPointPositionText"))
@@ -196,13 +196,13 @@ public partial class GameManagerSolo : MonoBehaviour
                 case 0:
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             clearRankedText.text = "1st";
                             clearRankedText.font = gameplaySoloENFont;
                             gameOverRankingPositionText.text = "1st";
                             gameOverRankingPositionText.font = gameplaySoloENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             clearRankedText.text = "1��";
                             gameOverRankingPositionText.text = "1��";
                             break;
@@ -217,13 +217,13 @@ public partial class GameManagerSolo : MonoBehaviour
                 case 1:
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             clearRankedText.text = "2nd";
                             clearRankedText.font = gameplaySoloENFont;
                             gameOverRankingPositionText.text = "2nd";
                             gameOverRankingPositionText.font = gameplaySoloENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             clearRankedText.text = "2��";
                             clearRankedText.font = gameplaySoloJPFont;
                             gameOverRankingPositionText.text = "2��";
@@ -239,13 +239,13 @@ public partial class GameManagerSolo : MonoBehaviour
                 case 2:
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             clearRankedText.text = "3rd";
                             clearRankedText.font = gameplaySoloENFont;
                             gameOverRankingPositionText.text = "3rd";
                             gameOverRankingPositionText.font = gameplaySoloENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             clearRankedText.text = "3��";
                             clearRankedText.font = gameplaySoloJPFont;
                             gameOverRankingPositionText.text = "3��";
@@ -262,13 +262,13 @@ public partial class GameManagerSolo : MonoBehaviour
                 case 3:
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             clearRankedText.text = "4th";
                             clearRankedText.font = gameplaySoloENFont;
                             gameOverRankingPositionText.text = "4th";
                             gameOverRankingPositionText.font = gameplaySoloENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             clearRankedText.text = "4��";
                             clearRankedText.font = gameplaySoloJPFont;
                             gameOverRankingPositionText.text = "4��";
@@ -285,13 +285,13 @@ public partial class GameManagerSolo : MonoBehaviour
                 case 4:
                     switch (Language.gameDisplayLanguage)
                     {
-                        case Language.DisplayLanauge.English:
+                        case Language.DisplayLanguage.English:
                             clearRankedText.text = "5th";
                             clearRankedText.font = gameplaySoloENFont;
                             gameOverRankingPositionText.text = "5th";
                             gameOverRankingPositionText.font = gameplaySoloENFont;
                             break;
-                        case Language.DisplayLanauge.Japanese:
+                        case Language.DisplayLanguage.Japanese:
                             clearRankedText.text = "5��";
                             clearRankedText.font = gameplaySoloJPFont;
                             gameOverRankingPositionText.text = "5��";

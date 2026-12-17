@@ -36,13 +36,13 @@ public class ChooseDifficultyMultiplayer : MonoBehaviour
     {
         difficultyCanvas.SetActive(true);
         pleaseWaitCanvas.SetActive(false);
-        if(Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if(Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 chooseDifficultyTitleText.text = chooseDifficultyMultiplay_EN.GetLabelContent("ChooseDifficultyTitleText");
                 chooseDifficultyTitleText.font = chooseDifficultyMultiplayENFont;
                 pleaseWaitLabelText.text = chooseDifficultyMultiplay_EN.GetLabelContent("PleaseWaitLabelText");
@@ -62,7 +62,7 @@ public class ChooseDifficultyMultiplayer : MonoBehaviour
                 estimatedTimeText.text = estimatedEasyTime.ToString() + " " + chooseDifficultyMultiplay_EN.GetLabelContent("EstimatedTimeText");
                 estimatedTimeText.font = chooseDifficultyMultiplayENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 chooseDifficultyTitleText.text = chooseDifficultyMultiplay_JP.GetLabelContent("ChooseDifficultyTitleText");
                 chooseDifficultyTitleText.font = chooseDifficultyMultiplayJPFont;
                 chooseDifficultyTitleText.fontStyle = FontStyle.Bold;
@@ -108,11 +108,11 @@ public class ChooseDifficultyMultiplayer : MonoBehaviour
     {
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 difficultyText.text = difficulty;
                 difficultyText.font = chooseDifficultyMultiplayENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 switch (difficulty)
                 {
                     case "Easy":
@@ -163,11 +163,11 @@ public class ChooseDifficultyMultiplayer : MonoBehaviour
                 btnHard.GetComponent<Image>().color = buttonNormalColor;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         estimatedTimeText.text = estimatedEasyTime.ToString() + " " + chooseDifficultyMultiplay_EN.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultyMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         estimatedTimeText.text = estimatedEasyTime.ToString() + chooseDifficultyMultiplay_JP.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultyMultiplayJPFont;
                         estimatedTimeText.fontStyle = FontStyle.Bold;
@@ -183,11 +183,11 @@ public class ChooseDifficultyMultiplayer : MonoBehaviour
                 btnHard.GetComponent<Image>().color = buttonNormalColor;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         estimatedTimeText.text = estimatedNormalTime.ToString() + " " + chooseDifficultyMultiplay_EN.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultyMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         estimatedTimeText.text = estimatedNormalTime.ToString() + chooseDifficultyMultiplay_JP.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultyMultiplayJPFont;
                         estimatedTimeText.fontStyle = FontStyle.Bold;
@@ -203,11 +203,11 @@ public class ChooseDifficultyMultiplayer : MonoBehaviour
                 btnHard.GetComponent<Image>().color = buttonSelectedColor;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         estimatedTimeText.text = estimatedHardTime.ToString() + " " + chooseDifficultyMultiplay_EN.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultyMultiplayENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         estimatedTimeText.text = estimatedNormalTime.ToString() + chooseDifficultyMultiplay_JP.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultyMultiplayJPFont;
                         estimatedTimeText.fontStyle = FontStyle.Bold;

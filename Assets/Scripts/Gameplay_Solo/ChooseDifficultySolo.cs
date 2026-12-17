@@ -33,16 +33,16 @@ public class ChooseDifficultySolo : MonoBehaviour
     {
         difficultyCanvas.SetActive(true);
         pleaseWaitCanvas.SetActive(false);
-        if (Language.gameDisplayLanguage == Language.DisplayLanauge.None)
+        if (Language.gameDisplayLanguage == Language.DisplayLanguage.None)
         {
-            Language.gameDisplayLanguage = Language.DisplayLanauge.English;
+            Language.gameDisplayLanguage = Language.DisplayLanguage.English;
         }
     }
     private void SwitchLanguage()
     {
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 difficultyTitleText.text = chooseDifficultySolo_EN.GetLabelContent("ChosenDifficultyText");
                 difficultyTitleText.font = chooseDifficultySoloENFont;
                 easyText.text = chooseDifficultySolo_EN.GetLabelContent("EasyText");
@@ -62,7 +62,7 @@ public class ChooseDifficultySolo : MonoBehaviour
                 estimatedTimeText.text = estimatedEasyTime.ToString() + " " + chooseDifficultySolo_EN.GetLabelContent("EstimatedTimeText");
                 estimatedTimeText.font = chooseDifficultySoloENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 difficultyTitleText.text = chooseDifficultySolo_JP.GetLabelContent("ChosenDifficultyText");
                 difficultyTitleText.font = chooseDifficultySoloJPFont;
                 difficultyTitleText.fontStyle = FontStyle.Bold;
@@ -108,11 +108,11 @@ public class ChooseDifficultySolo : MonoBehaviour
     {
         switch (Language.gameDisplayLanguage)
         {
-            case Language.DisplayLanauge.English:
+            case Language.DisplayLanguage.English:
                 difficultyText.text = chooseDifficultySolo_EN.GetLabelContent(difficulty+"Text");
                 difficultyText.font = chooseDifficultySoloENFont;
                 break;
-            case Language.DisplayLanauge.Japanese:
+            case Language.DisplayLanguage.Japanese:
                 difficultyText.text = chooseDifficultySolo_JP.GetLabelContent(difficulty + "Text");
                 difficultyText.font = chooseDifficultySoloJPFont;
                 difficultyText.fontStyle = FontStyle.Bold;
@@ -133,11 +133,11 @@ public class ChooseDifficultySolo : MonoBehaviour
                 btnHard.GetComponent<Image>().color = buttonNormalColor;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         estimatedTimeText.text = estimatedEasyTime.ToString() + " " + chooseDifficultySolo_EN.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultySoloENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         estimatedTimeText.text = estimatedEasyTime.ToString() + chooseDifficultySolo_JP.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultySoloJPFont;
                         estimatedTimeText.fontStyle = FontStyle.Bold;
@@ -153,11 +153,11 @@ public class ChooseDifficultySolo : MonoBehaviour
                 btnHard.GetComponent<Image>().color = buttonNormalColor;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         estimatedTimeText.text = estimatedNormalTime.ToString() + " " + chooseDifficultySolo_EN.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultySoloENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         estimatedTimeText.text = estimatedNormalTime.ToString() + chooseDifficultySolo_JP.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultySoloJPFont;
                         estimatedTimeText.fontStyle = FontStyle.Bold;
@@ -173,11 +173,11 @@ public class ChooseDifficultySolo : MonoBehaviour
                 btnHard.GetComponent<Image>().color = buttonSelectedColor;
                 switch (Language.gameDisplayLanguage)
                 {
-                    case Language.DisplayLanauge.English:
+                    case Language.DisplayLanguage.English:
                         estimatedTimeText.text = estimatedHardTime.ToString() + " " + chooseDifficultySolo_EN.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultySoloENFont;
                         break;
-                    case Language.DisplayLanauge.Japanese:
+                    case Language.DisplayLanguage.Japanese:
                         estimatedTimeText.text = estimatedHardTime.ToString() + chooseDifficultySolo_JP.GetLabelContent("EstimatedTimeText");
                         estimatedTimeText.font = chooseDifficultySoloJPFont;
                         estimatedTimeText.fontStyle = FontStyle.Bold;
